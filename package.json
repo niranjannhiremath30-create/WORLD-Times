@@ -1,0 +1,13 @@
+{
+  "name": "world-timings",
+  "version": "1.0.0",
+  "description": "Live world time display application",
+  "scripts": {
+    "start": "npx serve . -p 3000",
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}

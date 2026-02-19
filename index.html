@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Time - Live Global Clock</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Decorative flower border elements -->
+    <div class="flower-border flower-top-left"></div>
+    <div class="flower-border flower-top-right"></div>
+    <div class="flower-border flower-bottom-left"></div>
+    <div class="flower-border flower-bottom-right"></div>
+    <div class="flower-corner flower-corner-tl"></div>
+    <div class="flower-corner flower-corner-tr"></div>
+    <div class="flower-corner flower-corner-bl"></div>
+    <div class="flower-corner flower-corner-br"></div>
+
+    <main class="container">
+        <header class="header">
+            <h1 class="title">World Time</h1>
+            <p class="subtitle">Live Global Clock</p>
+        </header>
+
+        <section class="clock-section">
+            <div class="country-selector">
+                <label for="country-select" class="selector-label">Select Country</label>
+                <div class="select-wrapper">
+                    <select id="country-select" class="country-dropdown" aria-label="Select country for time display">
+                        <option value="Asia/Kolkata">India</option>
+                        <option value="America/New_York">United States (New York)</option>
+                        <option value="America/Los_Angeles">United States (Los Angeles)</option>
+                        <option value="America/Chicago">United States (Chicago)</option>
+                        <option value="Europe/London">United Kingdom (London)</option>
+                        <option value="Europe/Paris">France (Paris)</option>
+                        <option value="Europe/Berlin">Germany (Berlin)</option>
+                        <option value="Asia/Tokyo">Japan (Tokyo)</option>
+                        <option value="Asia/Shanghai">China (Shanghai)</option>
+                        <option value="Asia/Dubai">UAE (Dubai)</option>
+                        <option value="Australia/Sydney">Australia (Sydney)</option>
+                        <option value="Australia/Melbourne">Australia (Melbourne)</option>
+                        <option value="America/Sao_Paulo">Brazil (São Paulo)</option>
+                        <option value="America/Toronto">Canada (Toronto)</option>
+                        <option value="Asia/Singapore">Singapore</option>
+                        <option value="Asia/Hong_Kong">Hong Kong</option>
+                        <option value="Europe/Moscow">Russia (Moscow)</option>
+                        <option value="Africa/Cairo">Egypt (Cairo)</option>
+                        <option value="Africa/Johannesburg">South Africa (Johannesburg)</option>
+                        <option value="Pacific/Auckland">New Zealand (Auckland)</option>
+                        <option value="America/Mexico_City">Mexico (Mexico City)</option>
+                        <option value="Asia/Seoul">South Korea (Seoul)</option>
+                        <option value="Europe/Rome">Italy (Rome)</option>
+                        <option value="Europe/Madrid">Spain (Madrid)</option>
+                        <option value="America/Buenos_Aires">Argentina (Buenos Aires)</option>
+                    </select>
+                    <span class="select-arrow">▼</span>
+                </div>
+            </div>
+
+            <div class="clock-display">
+                <div class="clock-face">
+                    <div class="time-display" id="time-display">--:--:--</div>
+                    <div class="period-display" id="period-display"></div>
+                    <div class="date-display" id="date-display"></div>
+                    <div class="timezone-display" id="timezone-display"></div>
+                </div>
+            </div>
+
+            <div class="status-indicator" id="status-indicator">
+                <span class="status-dot"></span>
+                <span class="status-text" id="status-text">Live</span>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
